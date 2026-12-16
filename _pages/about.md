@@ -25,7 +25,7 @@ redirect_from:
 **Bachelor**, Fudan University  
 *(2020-09 — 2024-06)*  
 
-My research focuses on **LLM agents**, **agentic reinforcement learning**, and **efficient inference for coding & CLI agents**—spanning multi-turn credit assignment (**A³ / ShellOps**), adaptive structured agentic inference (**JevSpawn**), and native non-Transformer speculative decoding (**Spancast**). Previously, I also worked on multimodal medical AI and vision–language agent systems.
+My research focuses on **LLM agents**, **agentic reinforcement learning**, **efficient inference for coding & CLI agents**, and **autonomous scientific synthesis**—spanning multi-turn credit assignment (**A³ / ShellOps**), adaptive structured agentic inference (**JevSpawn**), native non-Transformer speculative decoding (**Spancast**), and living domain genealogies (**SciLineage**). Previously, I also worked on multimodal medical AI and vision–language agent systems.
 
 **Quick Links:** [GitHub](https://github.com/Hoyant-Su) · [Hugging Face](https://huggingface.co/Hoyant-Su) · [X (@HaoyangSu_)](https://x.com/HaoyangSu_) · [Google Scholar](https://scholar.google.com/citations?user=a5INLkEAAAAJ) · [ORCID](https://orcid.org/0000-0003-3378-1440)
 
@@ -33,65 +33,71 @@ My research focuses on **LLM agents**, **agentic reinforcement learning**, and *
 
 # 📄 Representative Works
 
-1. **Spancast: Native Draft Architectures for Speculative Decoding in the Coding Era**  
+1. **SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies**  
+   *arXiv preprint arXiv:2612.24627 (2026)*  
+   **Haoyang Su**  
+   *TL;DR:* Operates above static LLM survey writers—combining macro frontier discovery & white-space prediction (bibliographic coupling, author migration, survey supply gaps, ecosystem signals) with micro living domain genealogies (verbatim-verified epistemic triples, gated local bifurcation, and retroactive lifting).  
+   [📄 Paper](https://arxiv.org/abs/2612.24627) · [💻 Code](https://github.com/Hoyant-Su/SciLineage)
+
+2. **Spancast: Native Draft Architectures for Speculative Decoding in the Coding Era**  
    *arXiv preprint arXiv:2612.05048 (2026)*  
    **Haoyang Su**, Weiran Huang  
    *TL;DR:* A 98.6M non-Transformer drafter (Grouped State Channel + Null-Key Attention + Masked Parallel Tree Decoding) achieving **3.1×–5.0× wall-clock speedup** zero-shot across **17 target LLMs (3B–32B)** with no target-specific fine-tuning.  
    [📄 Paper](https://arxiv.org/abs/2612.05048) · [🌐 Project Page](https://hoyant-su.github.io/Spancast/) · [💻 Code](https://github.com/Hoyant-Su/Spancast) · [🤗 Model](https://huggingface.co/Hoyant-Su/Spancast)
 
-2. **JevSpawn: Adaptive Agentic Inference through Compositional Action Spaces**  
+3. **JevSpawn: Adaptive Agentic Inference through Compositional Action Spaces**  
    *arXiv preprint arXiv:2610.00437 (2026)*  
    **Haoyang Su**, Weiran Huang  
    *TL;DR:* Training-free compositional policy connecting natural-language task specs to adaptive finite action spaces with parallel spawning, shared prefix reuse, and feedback-driven branch recovery.  
    [📄 Paper](https://arxiv.org/abs/2610.00437) · [💻 Code](https://github.com/Hoyant-Su/JevSpawn)
 
-3. **Predicting major adverse cardiovascular events from incomplete clinical data through interpretable multimodal AI system**  
+4. **Predicting major adverse cardiovascular events from incomplete clinical data through interpretable multimodal AI system**  
    *npj Digital Medicine (2026)*  
    Shaohao Rui, Jinyi Xiang, **Haoyang Su**, Yifan Gao, Xingyu Chen, Tingxuan Yin, Lei Zhao, Xiaosong Wang, Lian-Ming Wu  
    [📄 Paper Link](https://www.nature.com/articles/s41746-026-03008-3)
 
-4. **Learning CLI Agents with Structured Action Credit under Selective Observation**  
+5. **Learning CLI Agents with Structured Action Credit under Selective Observation**  
    *NeurIPS 2026*  
    **Haoyang Su**, Ying Wen  
    *TL;DR:* Introduces **Action Advantage Assignment (A³)** (AST-structured turn-level credit + tree-level margins), **σ-Reveal** (budgeted context selection), and the **ShellOps** verifiable CLI benchmark—doubling hybrid exact match on Qwen3-14B (**24.6%** vs. 11.3% GSPO).  
    [📄 Paper](https://arxiv.org/abs/2605.08013) · [🌐 Project Page](https://hoyant-su.github.io/agentic-rl-a3-project/) · [💻 Code](https://github.com/Hoyant-Su/Agentic-RL-A3) · [🤗 Weights (A3-Qwen3-14B)](https://huggingface.co/Hoyant-Su/A3-Qwen3-14B) · [📊 Dataset (ShellOps)](https://huggingface.co/datasets/Hoyant-Su/ShellOps)
 
-5. **MolClaw: An Autonomous Agent with Hierarchical Skills for Drug Molecule Evaluation, Screening, and Optimization**  
+6. **MolClaw: An Autonomous Agent with Hierarchical Skills for Drug Molecule Evaluation, Screening, and Optimization**  
    *arXiv preprint arXiv:2604.21937 (2026)*  
    Lisheng Zhang, Lilong Wang, Xiangyu Sun, Wei Tang, **Haoyang Su**, Yuehui Qian, Qikui Yang, Qingsong Li, Zhenyu Tang, Haoran Sun, Yingnan Han, Yankai Jiang, Wenjie Lou, Bowen Zhou, Xiaosong Wang, Lei Bai, Zhengwei Xie  
    [📄 Paper Link](https://arxiv.org/abs/2604.21937)
 
-6. **LAMMI-Pathology: A Tool-Centric Bottom-Up LVLM-Agent Framework for Molecularly Informed Medical Intelligence in Pathology**  
+7. **LAMMI-Pathology: A Tool-Centric Bottom-Up LVLM-Agent Framework for Molecularly Informed Medical Intelligence in Pathology**  
    *AAAI 2027*  
    **Haoyang Su**, Shaoting Zhang, Xiaosong Wang  
    [📄 Paper Link](https://arxiv.org/abs/2602.18773)
 
-7. **A Multi-phase CT Dataset for Automated Differential Diagnosis of Liver Tumors**  
+8. **A Multi-phase CT Dataset for Automated Differential Diagnosis of Liver Tumors**  
    *Scientific Data 13, 31 (2026)*  
    Xiang'an Wu, **Haoyang Su**, Yiwei Hua, Yali Xu, Lilong Wang, Xiaosong Wang, Shitian Wang, Bao Jin, Xiao Liu, Xueshuai Wan, Qiang Sun, Xuan Wang, Shunda Du  
    [📄 Paper Link](https://www.nature.com/articles/s41597-025-06343-4)
 
-8. **SCP: Accelerating Discovery with a Global Web of Autonomous Scientific Agents**  
+9. **SCP: Accelerating Discovery with a Global Web of Autonomous Scientific Agents**  
    *arXiv preprint arXiv:2512.24189 (2025)*  
    Yankai Jiang, Wenjie Lou, Lilong Wang, Zhenyu Tang, Shiyang Feng, Jiaxuan Lu, Haoran Sun, Yaning Pan, Shuang Gu, **Haoyang Su**, Feng Liu, Wangxu Wei, Pan Tan, Dongzhan Zhou, Fenghua Ling, Cheng Tan, Bo Zhang, Xiaosong Wang, Lei Bai, Bowen Zhou  
    [📄 Paper Link](https://arxiv.org/abs/2512.24189)
 
-9. **A Composite Alignment-Aware Framework for Myocardial Lesion Segmentation in Multi-sequence CMR Images**  
+10. **A Composite Alignment-Aware Framework for Myocardial Lesion Segmentation in Multi-sequence CMR Images**  
    *MICCAI 2025-09-21*  
    Yifan Gao, Shaohao Rui, **Haoyang Su**, Jinyi Xiang, Lianming Wu, Xiaosong Wang  
    [📄 Paper Link](https://link.springer.com/chapter/10.1007/978-3-032-04927-8_1)
 
-10. **CTSL: Codebook-based Temporal-Spatial Learning for Accurate Non-Contrast Cardiac Risk Prediction Using Cine MRIs**  
+11. **CTSL: Codebook-based Temporal-Spatial Learning for Accurate Non-Contrast Cardiac Risk Prediction Using Cine MRIs**  
    *MICCAI 2025-09-18*  
    **Haoyang Su**, Shaohao Rui, Jinyi Xiang, Lianming Wu, Xiaosong Wang  
    [📄 Paper Link](https://link.springer.com/chapter/10.1007/978-3-032-05182-0_15)
 
-11. **PRISM: Unsupervised Visual Representations and Textual Prompts for Explainable MACE Survival Prediction from Cardiac Cine MRI**  
+12. **PRISM: Unsupervised Visual Representations and Textual Prompts for Explainable MACE Survival Prediction from Cardiac Cine MRI**  
    *arXiv preprint arXiv:2508.19325 (2025)*  
    **Haoyang Su**, Jin-Yi Xiang, Shaohao Rui, Yifan Gao, Xingyu Chen, Tingxuan Yin, Xiaosong Wang, Lian-Ming Wu  
    [📄 Paper Link](https://arxiv.org/abs/2508.19325)
 
-12. **CardioCoT: Hierarchical Reasoning for Multimodal Survival Analysis**  
+13. **CardioCoT: Hierarchical Reasoning for Multimodal Survival Analysis**  
    *arXiv preprint arXiv:2505.19195 (2025)*  
    Shaohao Rui, **Haoyang Su**, Jinyi Xiang, Lian-Ming Wu, Xiaosong Wang  
    [📄 Paper Link](https://arxiv.org/abs/2505.19195)
