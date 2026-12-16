@@ -25,21 +25,25 @@ redirect_from:
 **Bachelor**, Fudan University  
 *(2020-09 — 2024-06)*  
 
-My research focuses on the development of vision–language models (LVLMs), multi-agent reasoning systems (MAS), and agentic RL.
+My research focuses on **LLM agents**, **agentic reinforcement learning**, and **efficient inference for coding & CLI agents**—spanning multi-turn credit assignment (**A³ / ShellOps**), adaptive structured agentic inference (**JevSpawn**), and native non-Transformer speculative decoding (**Spancast**). Previously, I also worked on multimodal medical AI and vision–language agent systems.
+
+**Quick Links:** [GitHub](https://github.com/Hoyant-Su) · [Hugging Face](https://huggingface.co/Hoyant-Su) · [X (@HaoyangSu_)](https://x.com/HaoyangSu_) · [Google Scholar](https://scholar.google.com/citations?user=a5INLkEAAAAJ) · [ORCID](https://orcid.org/0000-0003-3378-1440)
 
 ---
 
 # 📄 Representative Works
 
-1. **Native Draft Architectures for Speculative Decoding in the Coding Era**  
+1. **Spancast: Native Draft Architectures for Speculative Decoding in the Coding Era**  
    *arXiv preprint arXiv:2612.05048 (2026)*  
    **Haoyang Su**, Weiran Huang  
-   [📄 Paper Link](https://arxiv.org/abs/2612.05048)
+   *TL;DR:* A 98.6M non-Transformer drafter (Grouped State Channel + Null-Key Attention + Masked Parallel Tree Decoding) achieving **3.1×–5.0× wall-clock speedup** zero-shot across **17 target LLMs (3B–32B)** with no target-specific fine-tuning.  
+   [📄 Paper](https://arxiv.org/abs/2612.05048) · [🌐 Project Page](https://hoyant-su.github.io/Spancast/) · [💻 Code](https://github.com/Hoyant-Su/Spancast) · [🤗 Model](https://huggingface.co/Hoyant-Su/Spancast)
 
 2. **JevSpawn: Adaptive Agentic Inference through Compositional Action Spaces**  
    *arXiv preprint arXiv:2610.00437 (2026)*  
    **Haoyang Su**, Weiran Huang  
-   [📄 Paper Link](https://arxiv.org/abs/2610.00437)
+   *TL;DR:* Training-free compositional policy connecting natural-language task specs to adaptive finite action spaces with parallel spawning, shared prefix reuse, and feedback-driven branch recovery.  
+   [📄 Paper](https://arxiv.org/abs/2610.00437) · [💻 Code](https://github.com/Hoyant-Su/JevSpawn)
 
 3. **Predicting major adverse cardiovascular events from incomplete clinical data through interpretable multimodal AI system**  
    *npj Digital Medicine (2026)*  
@@ -49,7 +53,8 @@ My research focuses on the development of vision–language models (LVLMs), mult
 4. **Learning CLI Agents with Structured Action Credit under Selective Observation**  
    *NeurIPS 2026*  
    **Haoyang Su**, Ying Wen  
-   [📄 Paper Link](https://arxiv.org/abs/2605.08013)
+   *TL;DR:* Introduces **Action Advantage Assignment (A³)** (AST-structured turn-level credit + tree-level margins), **σ-Reveal** (budgeted context selection), and the **ShellOps** verifiable CLI benchmark—doubling hybrid exact match on Qwen3-14B (**24.6%** vs. 11.3% GSPO).  
+   [📄 Paper](https://arxiv.org/abs/2605.08013) · [🌐 Project Page](https://hoyant-su.github.io/agentic-rl-a3-project/) · [💻 Code](https://github.com/Hoyant-Su/Agentic-RL-A3) · [🤗 Weights (A3-Qwen3-14B)](https://huggingface.co/Hoyant-Su/A3-Qwen3-14B) · [📊 Dataset (ShellOps)](https://huggingface.co/datasets/Hoyant-Su/ShellOps)
 
 5. **MolClaw: An Autonomous Agent with Hierarchical Skills for Drug Molecule Evaluation, Screening, and Optimization**  
    *arXiv preprint arXiv:2604.21937 (2026)*  
@@ -94,5 +99,11 @@ My research focuses on the development of vision–language models (LVLMs), mult
 ---
 
 # 📫 Contact / Links
+- **Email**: [240107100018@sii.edu.cn](mailto:240107100018@sii.edu.cn)
+- **X (Twitter)**: [@HaoyangSu_](https://x.com/HaoyangSu_)
+- **GitHub**: [Hoyant-Su](https://github.com/Hoyant-Su)
+- **Hugging Face**: [Hoyant-Su](https://huggingface.co/Hoyant-Su)
+- **Google Scholar**: [Haoyang Su](https://scholar.google.com/citations?user=a5INLkEAAAAJ)
+- **ResearchGate**: [Haoyang-Su-5](https://www.researchgate.net/profile/Haoyang-Su-5)
 - **ORCID**: [0000-0003-3378-1440](https://orcid.org/0000-0003-3378-1440)
 

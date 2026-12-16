@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Haoyang Su"
-description              : "PhD student working on vision-language models, medical AI, LVLM Agents."
+description              : "PhD student working on LLM agents, agentic RL, and efficient coding inference."
 repository               : "Hoyant-Su/Hoyant-Su.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -37,7 +37,8 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "Hoyant-Su"
+  huggingface      : "Hoyant-Su"
   google_plus      :
   keybase          :
   instagram        :
@@ -51,7 +52,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : 
+  twitter          : "HaoyangSu_"
   vine             :
   weibo            :
   xing             :
