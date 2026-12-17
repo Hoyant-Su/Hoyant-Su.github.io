@@ -37,7 +37,7 @@ My research focuses on **LLM agents**, **agentic reinforcement learning**, **eff
    *arXiv preprint arXiv:2612.24627 (2026)*  
    **Haoyang Su**  
    *TL;DR:* Operates above static LLM survey writers—combining macro frontier discovery & white-space prediction (bibliographic coupling, author migration, survey supply gaps, ecosystem signals) with micro living domain genealogies (verbatim-verified epistemic triples, gated local bifurcation, and retroactive lifting).  
-   [📄 Paper](https://arxiv.org/abs/2612.24627) · [🌐 Project Page & Explorer](https://hoyant-su.github.io/scilineage-demo/?v=3) · [💻 Code](https://github.com/Hoyant-Su/SciLineage)
+   [📄 Paper](https://arxiv.org/abs/2612.24627) · [🌐 Project Page & Explorer](https://hoyant-su.github.io/scilineage-demo/?v=4) · [💻 Code](https://github.com/Hoyant-Su/SciLineage)
 
 2. **Spancast: Native Draft Architectures for Speculative Decoding in the Coding Era**  
    *arXiv preprint arXiv:2612.05048 (2026)*  

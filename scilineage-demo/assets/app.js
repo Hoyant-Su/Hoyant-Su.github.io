@@ -4,10 +4,11 @@
   const DATA = JSON.parse(document.getElementById("portal-data").textContent);
 
   const state = {
-    macroTab: "live",
+    validationTab: "backtest",
     liveQuarter: DATA.live.quarters[DATA.live.quarters.length - 1] || "2026-Q4",
     liveQuery: "",
     liveSort: "whitespace_score",
+    liveZeroOnly: true,
     liveShowAll: false,
     frontierIdx: 0,
     epoch: 4,
@@ -26,25 +27,43 @@
       .replace(/"/g, "&quot;");
   }
 
-  /* ---------------- Macro Section ---------------- */
-  function renderMacro() {
-    document.querySelectorAll("[data-macro-tab]").forEach((btn) => {
-      btn.classList.toggle("active", btn.dataset.macroTab === state.macroTab);
-    });
-    const container = document.getElementById("macro-content");
-    if (state.macroTab === "live") {
-      renderLiveRadar(container);
-    } else if (state.macroTab === "backtest") {
-      renderBacktest(container);
-    } else {
-      renderCitationAudit(container);
-    }
-  }
+  /* ---------------- Future Survey Forecasts (Primary Spotlight) ---------------- */
+  function renderForecasts() {
+    const container = document.getElementById("forecast-content");
+    const allRows = (DATA.live.slices[state.liveQuarter] || []).slice();
+    const zeroRows = allRows.filter((r) => r.covering_surveys === 0);
+    zeroRows.sort((a, b) => b.whitespace_score - a.whitespace_score);
 
-  function renderLiveRadar(container) {
-    const rows = (DATA.live.slices[state.liveQuarter] || []).slice();
+    const topCards = zeroRows.slice(0, 6).map((r, idx) => {
+      const anchors = r.anchor_titles
+        .slice(0, 2)
+        .map((t) => `<div>&bull; ${esc(t)}</div>`)
+        .join("");
+      return `<div class="forecast-card">
+        <div>
+          <div class="forecast-rank">
+            <span class="tag tag-sand">0 Existing Surveys</span>
+            <span class="num" style="font-weight:700;color:#2e6f62;">#${idx + 1} &middot; WS ${r.whitespace_score.toFixed(1)}</span>
+          </div>
+          <div class="forecast-title" style="margin-top:8px;">${esc(r.title)}</div>
+          <div class="forecast-scope" style="margin-top:5px;">${esc(r.scope)}</div>
+        </div>
+        <div>
+          <div class="forecast-metrics">
+            <span><b>${r.size}</b> recent papers</span>
+            <span>Accel. <b style="color:#2e6f62;">${r.acceleration.toFixed(2)}&times;</b></span>
+          </div>
+          <div class="forecast-anchors" style="margin-top:6px;">
+            <div style="font-size:11px;font-family:monospace;color:#6b7280;margin-bottom:3px;">KEY ANCHOR PAPERS</div>
+            ${anchors}
+          </div>
+        </div>
+      </div>`;
+    }).join("");
+
     const q = state.liveQuery.trim().toLowerCase();
-    const filtered = rows.filter((r) => {
+    const filtered = allRows.filter((r) => {
+      if (state.liveZeroOnly && r.covering_surveys !== 0) return false;
       if (!q) return true;
       return (
         r.title.toLowerCase().includes(q) ||
@@ -58,7 +77,7 @@
     const quarterOpts = DATA.live.quarters
       .map(
         (qt) =>
-          `<option value="${esc(qt)}" ${qt === state.liveQuarter ? "selected" : ""}>Quarter: ${esc(qt)}</option>`
+          `<option value="${esc(qt)}" ${qt === state.liveQuarter ? "selected" : ""}>Forecast Slice: ${esc(qt)}</option>`
       )
       .join("");
 
@@ -89,22 +108,27 @@
       .join("");
 
     container.innerHTML = `
+      <div class="forecast-grid">${topCards}</div>
       <div class="toolbar">
         <select id="live-quarter-sel" class="select">${quarterOpts}</select>
-        <input id="live-search" class="input" type="text" placeholder="Filter emergent domains or anchor papers..." value="${esc(state.liveQuery)}" />
+        <input id="live-search" class="input" type="text" placeholder="Search forecasted survey topics or anchor papers..." value="${esc(state.liveQuery)}" />
         <select id="live-sort-sel" class="select">
           <option value="whitespace_score" ${state.liveSort === "whitespace_score" ? "selected" : ""}>Sort: White-Space Score</option>
           <option value="acceleration" ${state.liveSort === "acceleration" ? "selected" : ""}>Sort: Acceleration</option>
           <option value="size" ${state.liveSort === "size" ? "selected" : ""}>Sort: Cluster Size</option>
         </select>
-        <span class="tag tag-sage">${filtered.length} emergent clusters</span>
+        <label class="check-pill">
+          <input id="live-zero-only" type="checkbox" ${state.liveZeroOnly ? "checked" : ""} />
+          <span>Zero-Survey White Space Only (${zeroRows.length})</span>
+        </label>
+        <span class="tag tag-sage">${filtered.length} shown</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>#</th>
-              <th>Emergent Domain &amp; Top Anchors</th>
+              <th>Forecasted Survey Direction &amp; Anchor Papers</th>
               <th>Papers</th>
               <th>Accel.</th>
               <th>Survey Supply</th>
@@ -117,7 +141,7 @@
       ${
         !q && filtered.length > 8
           ? `<div style="margin-top:10px;text-align:center;"><button id="live-toggle-all" class="btn btn-sm" type="button">${
-              state.liveShowAll ? "Show top 8 clusters" : `Show all ${filtered.length} emergent clusters`
+              state.liveShowAll ? "Show top 8 directions" : `Show all ${filtered.length} directions`
             }</button></div>`
           : ""
       }
@@ -127,26 +151,42 @@
     if (toggleAllBtn) {
       toggleAllBtn.addEventListener("click", () => {
         state.liveShowAll = !state.liveShowAll;
-        renderLiveRadar(container);
+        renderForecasts();
       });
     }
-
     document.getElementById("live-quarter-sel").addEventListener("change", (e) => {
       state.liveQuarter = e.target.value;
-      renderLiveRadar(container);
+      renderForecasts();
     });
     document.getElementById("live-sort-sel").addEventListener("change", (e) => {
       state.liveSort = e.target.value;
-      renderLiveRadar(container);
+      renderForecasts();
+    });
+    document.getElementById("live-zero-only").addEventListener("change", (e) => {
+      state.liveZeroOnly = e.target.checked;
+      renderForecasts();
     });
     const inp = document.getElementById("live-search");
     inp.addEventListener("input", (e) => {
       state.liveQuery = e.target.value;
-      renderLiveRadar(container);
+      renderForecasts();
       const next = document.getElementById("live-search");
       next.focus();
       next.setSelectionRange(next.value.length, next.value.length);
     });
+  }
+
+  /* ---------------- Historical Validation Section ---------------- */
+  function renderValidation() {
+    document.querySelectorAll("[data-val-tab]").forEach((btn) => {
+      btn.classList.toggle("active", btn.dataset.valTab === state.validationTab);
+    });
+    const container = document.getElementById("validation-content");
+    if (state.validationTab === "backtest") {
+      renderBacktest(container);
+    } else {
+      renderCitationAudit(container);
+    }
   }
 
   function renderBacktest(container) {
@@ -509,10 +549,10 @@
   }
 
   /* ---------------- Event Wiring ---------------- */
-  document.querySelectorAll("[data-macro-tab]").forEach((btn) => {
+  document.querySelectorAll("[data-val-tab]").forEach((btn) => {
     btn.addEventListener("click", () => {
-      state.macroTab = btn.dataset.macroTab;
-      renderMacro();
+      state.validationTab = btn.dataset.valTab;
+      renderValidation();
     });
   });
 
@@ -564,6 +604,7 @@
     if (e.key === "Escape") lb.classList.remove("open");
   });
 
-  renderMacro();
+  renderForecasts();
   renderGenealogy();
+  renderValidation();
 })();
