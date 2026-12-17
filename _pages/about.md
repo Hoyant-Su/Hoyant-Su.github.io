@@ -43,7 +43,7 @@ My research focuses on **LLM agents**, **agentic reinforcement learning**, **eff
    *arXiv preprint arXiv:2612.05048 (2026)*  
    **Haoyang Su**, Weiran Huang  
    *TL;DR:* A 98.6M non-Transformer drafter (Grouped State Channel + Null-Key Attention + Masked Parallel Tree Decoding) achieving **3.1×–5.0× wall-clock speedup** zero-shot across **17 target LLMs (3B–32B)** with no target-specific fine-tuning.  
-   [📄 Paper](https://arxiv.org/abs/2612.05048) · [🌐 Project Page](https://hoyant-su.github.io/Spancast/) · [💻 Code](https://github.com/Hoyant-Su/Spancast) · [🤗 Model](https://huggingface.co/Hoyant-Su/Spancast)
+   [📄 Paper](https://arxiv.org/abs/2612.05048) · [🌐 Project Page](https://hoyant-su.github.io/Spancast/) · [💻 Code](https://github.com/Hoyant-Su/Spancast) · [🤗 Model](https://huggingface.co/Hoyant-Su/Spancast) · [📝 Blog](https://huggingface.co/blog/Hoyant-Su/why-your-speculative-drafter-shouldnt-be-a-transfo)
 
 3. **JevSpawn: Adaptive Agentic Inference through Compositional Action Spaces**  
    *arXiv preprint arXiv:2610.00437 (2026)*  
