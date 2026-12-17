@@ -1,0 +1,29 @@
+# Evolution Changelog — Self-Evolving AI Agents
+
+- **[Epoch 3] `SPLIT` (REJECTED)** on `foundations_taxonomies_and_evaluation`: Rejected SPLIT by Stability-Coherence Gate: delta_ISC=+0.0184, churn=0.2042, J=-0.0531.
+- **[Epoch 3] `SPLIT` (REJECTED)** on `model_centric_self_evolution`: Rejected SPLIT by Stability-Coherence Gate: delta_ISC=-0.0001, churn=0.1021, J=-0.0358.
+- **[Epoch 3] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Contamination-free benchmark for systematically evaluating LLM code generation and self-repair.
+- **[Epoch 3] `INSERT` (ACCEPTED)** on `model_centric_self_evolution`: Advances parametric multimodal foundation model scaling via dynamic-resolution vision training.
+- **[Epoch 3] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Empirical field study evaluating real-world performance and impact of generative AI assistants.
+- **[Epoch 3] `INSERT` (ACCEPTED)** on `model_centric_self_evolution`: Introduces large-scale reinforcement learning optimization for parametric LLM reasoning improvement.
+- **[Epoch 3] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Comprehensive literature survey synthesizing multimodal foundation model architectures and evaluation.
+- **[Epoch 3] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: System card detailing multimodal foundation model safety evaluation and capability assessments.
+- **[Epoch 3] `INSERT` (ACCEPTED)** on `model_centric_self_evolution`: Focuses on continual pretraining and scaling foundation models with synthetic data.
+- **[Epoch 3] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Clinical guideline providing a structured diagnostic taxonomy and assessment framework.
+- **[Epoch 2] `SPLIT` (REJECTED)** on `foundations_taxonomies_and_evaluation`: Rejected SPLIT by Stability-Coherence Gate: delta_ISC=+0.0102, churn=0.1969, J=-0.0587.
+- **[Epoch 2] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Clinical practice guideline framework; best routed to general frameworks and taxonomies.
+- **[Epoch 2] `INSERT` (ACCEPTED)** on `model_centric_self_evolution`: Parametric foundation model improvements via attention architecture and knowledge distillation.
+- **[Epoch 2] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Comprehensive survey of LLM-based multi-agent architectures, communication, and benchmarks.
+- **[Epoch 2] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Systematic literature review evaluating cognitive effects of AI dialogue systems.
+- **[Epoch 2] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Empirical evaluation of sycophancy and preference optimization in language models.
+- **[Epoch 2] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Multi-environment benchmark systematically evaluating LLMs as autonomous agents.
+- **[Epoch 2] `INSERT` (ACCEPTED)** on `autonomous_and_multi_agent_co_evolution`: Multi-agent collaborative framework using role-specialized agents and intermediate output verification.
+- **[Epoch 2] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Comprehensive survey organizing LLM evaluation dimensions, benchmarks, and assessment protocols.
+- **[Epoch 1] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Surveys LLM-based autonomous agents with a unified construction framework and evaluation strategies.
+- **[Epoch 1] `INSERT` (ACCEPTED)** on `model_centric_self_evolution`: Advances long-context foundation model scaling up to ten million multimodal tokens.
+- **[Epoch 1] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Out-of-domain biological literature review; best placed under general surveys and foundations.
+- **[Epoch 1] `INSERT` (ACCEPTED)** on `autonomous_and_multi_agent_co_evolution`: Open-ended autonomous agent using environment feedback, execution errors, and iterative self-verification.
+- **[Epoch 1] `INSERT` (ACCEPTED)** on `model_centric_self_evolution`: Directly addresses continual learning theory, methods, and stability-plasticity trade-offs without forgetting.
+- **[Epoch 1] `INSERT` (ACCEPTED)** on `foundations_taxonomies_and_evaluation`: Comprehensive LLM survey covering foundation model families, evaluation metrics, and benchmarks.
+- **[Epoch 1] `INSERT` (ACCEPTED)** on `model_centric_self_evolution`: Uses continued pre-training and GRPO reinforcement learning for parametric reasoning improvement.
+- **[Epoch 1] `INSERT` (ACCEPTED)** on `memory_knowledge_and_skill_scaffolding`: Unifies LLMs with external knowledge graphs for structured non-parametric knowledge scaffolding.

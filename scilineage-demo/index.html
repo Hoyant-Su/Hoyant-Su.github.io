@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SignalTree — Living Survey Hub</title>
+<style>
+  :root { --bg: #0b1020; --panel: #121933; --border: #26325b; --text: #e6ecff; --muted: #94a3c8; --accent: #60a5fa; --green: #34d399; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 42px 24px; }
+  .badge { display: inline-block; padding: 4px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; background: rgba(96,165,250,0.16); color: var(--accent); border: 1px solid rgba(96,165,250,0.35); }
+  .badge-green { background: rgba(52,211,153,0.14); color: var(--green); border-color: rgba(52,211,153,0.35); }
+  h1 { font-size: 36px; margin: 12px 0 8px; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); max-width: 780px; margin: 0 0 28px; font-size: 15px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 20px; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+  .card h2 { margin: 0; font-size: 21px; }
+  .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .m { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px; text-align: center; }
+  .mv { font-size: 18px; font-weight: 700; }
+  .ml { font-size: 11px; color: var(--muted); }
+  .actions { display: flex; gap: 10px; margin-top: auto; }
+  .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 13px; border: 1px solid var(--border); color: var(--text); background: #182142; }
+  .btn-primary { background: var(--accent); color: #081024; border-color: var(--accent); }
+  .bursts { margin-top: 28px; background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+  .chip { display: inline-block; margin: 4px 6px 4px 0; padding: 5px 10px; border-radius: 8px; background: var(--bg); border: 1px solid var(--border); font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">SignalTree Agentic Framework</span>
+  <span class="badge badge-green">Live Acceptance Hub</span>
+  <h1>Self-Evolving Living Survey Portals</h1>
+  <p class="lead">Continuously updated AI research taxonomies powered by polite five-platform signal capture (arXiv, HuggingFace Daily Papers, OpenAlex, GitHub, HackerNews), Stability-Coherence Gated tree evolution, and deterministic verbatim provenance verification.</p>
+  <div class="grid" id="cards"></div>
+  <div class="bursts">
+    <h3 style="margin-top:0;">Latest Cross-Platform Frontier Bursts</h3>
+    <div id="bursts"></div>
+  </div>
+</div>
+<script>
+const PORTALS = [{"slug": "self-evolving-agents", "topic_name": "Self-Evolving AI Agents", "topic_description": "Living survey tracking model-centric, memory/scaffolding, and multi-agent self-evolution.", "version": 3, "epoch": 3, "updated_at": "2026-12-09T15:28:37Z", "total_papers": 24, "leaf_nodes": 4, "tes": 1.0, "pgr": 1.0}, {"slug": "test-time-reasoning", "topic_name": "Test-Time Scaling & Reasoning Models", "topic_description": "Living survey tracking inference-time compute scaling, RL-driven reasoning, and verifier-guided search.", "version": 3, "epoch": 3, "updated_at": "2026-12-09T15:35:12Z", "total_papers": 24, "leaf_nodes": 4, "tes": 1.0, "pgr": 1.0}];
+const BURSTS = [{"topic_id": "vision-language", "name": "Vision-Language", "canonical_query": "vision-language", "keywords": ["vision-language", "deployment-time", "untrusted users", "safe deployment-time", "fresh serving", "vision-language driving programs"], "burst_score": 14.7011, "convergence_score": 0.8, "platforms": ["arxiv", "hackernews", "hf_papers", "openalex"], "paper_count": 6, "social_or_code_count": 1, "passes_academic_gate": true, "rationale": "Detected across 4 platform(s) (arxiv, hackernews, hf_papers, openalex) with 6 academic paper(s) and 1 code/social signal(s).", "sample_signal_ids": ["arxiv:2612.13633", "arxiv:2612.13518", "hf:2612.13564", "hf:2612.06285", "openalex:W4407794264", "openalex:W4416780398", "hn:50805459"], "detected_at": "2026-12-09T15:24:38Z"}, {"topic_id": "end-to-end", "name": "End-To-End", "canonical_query": "end-to-end", "keywords": ["end-to-end", "evidence-linked", "arena an evidence-linked", "auto-research", "autoresearch arena", "evidence-linked benchmark"], "burst_score": 7.6889, "convergence_score": 0.6, "platforms": ["github", "hf_papers", "openalex"], "paper_count": 2, "social_or_code_count": 1, "passes_academic_gate": true, "rationale": "Detected across 3 platform(s) (github, hf_papers, openalex) with 2 academic paper(s) and 1 code/social signal(s).", "sample_signal_ids": ["hf:2612.10395", "openalex:W4404330874", "github:RobotecAI/agentic-mobile-manipulator"], "detected_at": "2026-12-09T15:24:38Z"}, {"topic_id": "on-device", "name": "On-Device", "canonical_query": "on-device", "keywords": ["on-device", "generation and editing", "image generation", "editing on mobile", "moi-bench", "mobile devices"], "burst_score": 7.2968, "convergence_score": 0.4, "platforms": ["github", "hf_papers"], "paper_count": 3, "social_or_code_count": 1, "passes_academic_gate": true, "rationale": "Detected across 2 platform(s) (github, hf_papers) with 3 academic paper(s) and 1 code/social signal(s).", "sample_signal_ids": ["hf:2610.37599", "hf:2612.06285", "hf:2612.12225", "github:RobotecAI/agentic-mobile-manipulator"], "detected_at": "2026-12-09T15:24:38Z"}, {"topic_id": "open-ended", "name": "Open-Ended", "canonical_query": "open-ended", "keywords": ["open-ended", "discovery with ai", "open-ended and auditable", "auditable chemical discovery", "chemical discovery", "auditable chemical"], "burst_score": 7.1896, "convergence_score": 0.6, "platforms": ["arxiv", "hf_papers", "openalex"], "paper_count": 4, "social_or_code_count": 0, "passes_academic_gate": true, "rationale": "Detected across 3 platform(s) (arxiv, hf_papers, openalex) with 4 academic paper(s) and 0 code/social signal(s).", "sample_signal_ids": ["arxiv:2612.13505", "hf:2612.07734", "hf:2612.08204", "openalex:W4378505261"], "detected_at": "2026-12-09T15:24:38Z"}, {"topic_id": "real-time", "name": "Real-Time", "canonical_query": "real-time", "keywords": ["real-time", "real-time video", "streaming towards real-time", "real-time video editing", "minimax-h3", "video editing"], "burst_score": 6.9841, "convergence_score": 0.4, "platforms": ["hf_papers", "openalex"], "paper_count": 5, "social_or_code_count": 0, "passes_academic_gate": true, "rationale": "Detected across 2 platform(s) (hf_papers, openalex) with 5 academic paper(s) and 0 code/social signal(s).", "sample_signal_ids": ["hf:2612.13358", "hf:2612.07734", "hf:2612.11880", "hf:2612.11717", "openalex:W7119523234"], "detected_at": "2026-12-09T15:24:38Z"}, {"topic_id": "reasoning-llms", "name": "Reasoning Llms", "canonical_query": "reasoning llms", "keywords": ["reasoning llms", "llm reinforcement", "multi-agents", "progress and challenges", "modelship-ai", "modelship-ai modelship"], "burst_score": 6.7299, "convergence_score": 0.4, "platforms": ["github", "openalex"], "paper_count": 2, "social_or_code_count": 1, "passes_academic_gate": true, "rationale": "Detected across 2 platform(s) (github, openalex) with 2 academic paper(s) and 1 code/social signal(s).", "sample_signal_ids": ["openalex:W7196953391", "openalex:W4401023556", "github:modelship-ai/modelship"], "detected_at": "2026-12-09T15:24:38Z"}];
+document.getElementById("cards").innerHTML = PORTALS.map(p => `
+  <div class="card">
+    <div>
+      <span class="badge badge-green">v${p.version} · Epoch ${p.epoch}</span>
+      <span class="badge" style="margin-left:6px;">Updated ${p.updated_at.slice(0,10)}</span>
+    </div>
+    <h2>${p.topic_name}</h2>
+    <p style="color:var(--muted); margin:0; font-size:13px;">${p.topic_description}</p>
+    <div class="metrics">
+      <div class="m"><div class="mv">${p.total_papers}</div><div class="ml">Papers</div></div>
+      <div class="m"><div class="mv">${p.leaf_nodes}</div><div class="ml">Leaves</div></div>
+      <div class="m"><div class="mv">${p.tes.toFixed(3)}</div><div class="ml">Stability</div></div>
+      <div class="m"><div class="mv">${(p.pgr*100).toFixed(0)}%</div><div class="ml">Grounded</div></div>
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="./${p.slug}/index.html">Open Interactive Survey →</a>
+      <a class="btn" href="./${p.slug}/README.md">Awesome-MD</a>
+      <a class="btn" href="./${p.slug}/references.bib">BibTeX</a>
+    </div>
+  </div>
+`).join("");
+document.getElementById("bursts").innerHTML = BURSTS.map(b =>
+  `<span class="chip"><strong>${b.name}</strong> · score ${b.burst_score} · ${b.paper_count} papers (${b.platforms.join(", ")})</span>`
+).join("") || "<span style='color:var(--muted)'>No bursts recorded.</span>";
+</script>
+</body>
+</html>
