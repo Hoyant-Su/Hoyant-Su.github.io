@@ -3,58 +3,63 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Self-Evolving AI Agents — SignalTree Living Survey</title>
+<title>Self-Evolving AI Agents — SciLineage Living Survey</title>
+<link rel="icon" type="image/png" href="../assets/scilineage_owl.png" />
 <style>
   :root {
-    --bg: #0b1020; --panel: #121933; --panel-2: #182142; --border: #26325b;
-    --text: #e6ecff; --muted: #94a3c8; --accent: #60a5fa; --accent-2: #34d399;
-    --warn: #fbbf24; --danger: #f87171;
+    --bg: #faf8f4; --panel: #ffffff; --panel-2: #f3efe8; --border: #e2ddd4;
+    --text: #1c1917; --muted: #57534e; --accent: #8b2635; --accent-2: #2d6a4f;
+    --warn: #b45309; --danger: #b91c1c;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
-  header { padding: 24px 32px; border-bottom: 1px solid var(--border); background: linear-gradient(135deg, #0f1733, #111c3d); }
-  .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: rgba(96,165,250,0.16); color: var(--accent); border: 1px solid rgba(96,165,250,0.35); }
-  .badge-green { background: rgba(52,211,153,0.14); color: var(--accent-2); border-color: rgba(52,211,153,0.35); }
-  .badge-warn { background: rgba(251,191,36,0.14); color: var(--warn); border-color: rgba(251,191,36,0.35); }
-  h1 { margin: 8px 0 6px; font-size: 28px; letter-spacing: -0.02em; }
-  .subtitle { color: var(--muted); max-width: 900px; margin: 0; font-size: 14px; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  header { padding: 24px 32px; border-bottom: 2px solid var(--text); background: var(--paper, #fff); }
+  .brand-bar { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+  .brand-bar img { width: 44px; height: 44px; object-fit: contain; border: 1px solid var(--border); border-radius: 4px; padding: 2px; background: #fff; }
+  .badge { display: inline-block; padding: 2px 9px; border-radius: 3px; font-size: 11px; font-weight: 600; background: #f7ecee; color: var(--accent); border: 1px solid #e4c4c9; letter-spacing: 0.03em; }
+  .badge-green { background: #eaf4ef; color: var(--accent-2); border-color: #cce3d6; }
+  .badge-warn { background: #fef3c7; color: var(--warn); border-color: #fde68a; }
+  h1, h2 { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif; font-weight: 600; }
+  h1 { margin: 6px 0 6px; font-size: 28px; letter-spacing: -0.015em; color: var(--text); }
+  .subtitle { color: var(--muted); max-width: 900px; margin: 0; font-size: 14px; font-family: Georgia, serif; }
   .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 18px; }
-  .kpi { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
-  .kpi-val { font-size: 22px; font-weight: 700; color: var(--text); }
-  .kpi-lbl { font-size: 12px; color: var(--muted); }
-  main { display: grid; grid-template-columns: 340px 1fr; gap: 20px; padding: 20px 32px; max-width: 1600px; margin: 0 auto; }
+  .kpi { background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 10px 14px; }
+  .kpi-val { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 20px; font-weight: 600; color: var(--text); }
+  .kpi-lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  main { display: grid; grid-template-columns: 330px 1fr; gap: 22px; padding: 24px 32px; max-width: 1560px; margin: 0 auto; }
   @media (max-width: 980px) { main { grid-template-columns: 1fr; } }
-  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
-  .card h2 { margin: 0 0 12px; font-size: 16px; display: flex; justify-content: space-between; align-items: center; }
-  .tree-node { margin-left: 14px; border-left: 1px dashed var(--border); padding-left: 10px; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 4px; padding: 18px; }
+  .card h2 { margin: 0 0 12px; font-size: 17px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  .tree-node { margin-left: 14px; border-left: 1px solid var(--border); padding-left: 10px; }
   .tree-root { margin-left: 0; border-left: none; padding-left: 0; }
-  .node-btn { width: 100%; text-align: left; background: transparent; border: 1px solid transparent; color: var(--text); padding: 7px 10px; border-radius: 8px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 13px; margin-bottom: 4px; }
+  .node-btn { width: 100%; text-align: left; background: transparent; border: 1px solid transparent; color: var(--text); padding: 7px 10px; border-radius: 3px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 13px; margin-bottom: 4px; }
   .node-btn:hover { background: var(--panel-2); }
-  .node-btn.active { background: rgba(96,165,250,0.18); border-color: var(--accent); color: #fff; }
-  .node-count { font-size: 11px; color: var(--muted); background: rgba(255,255,255,0.06); padding: 2px 7px; border-radius: 99px; }
+  .node-btn.active { background: #f7ecee; border-color: var(--accent); color: var(--accent); font-weight: 600; }
+  .node-count { font-family: ui-monospace, monospace; font-size: 11px; color: var(--muted); background: var(--panel-2); padding: 2px 7px; border-radius: 3px; }
   .toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; align-items: center; }
-  input[type="search"] { flex: 1; min-width: 220px; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 13px; }
-  .btn { padding: 8px 13px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); cursor: pointer; font-size: 12px; font-weight: 600; }
-  .btn:hover { border-color: var(--accent); }
-  .btn-primary { background: var(--accent); color: #081024; border-color: var(--accent); }
+  input[type="search"] { flex: 1; min-width: 220px; padding: 8px 12px; border-radius: 3px; border: 1px solid #cfc8bc; background: #fff; color: var(--text); font-size: 13px; }
+  .btn { padding: 7px 13px; border-radius: 3px; border: 1px solid #cfc8bc; background: #fff; color: var(--text); cursor: pointer; font-size: 12px; font-weight: 500; text-decoration: none; }
+  .btn:hover { background: var(--panel-2); border-color: var(--text); }
+  .btn-primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+  .btn-primary:hover { background: #711e2a; border-color: #711e2a; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
   th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
-  th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
-  tr:hover td { background: rgba(255,255,255,0.025); }
+  th { color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }
+  tr:hover td { background: #faf8f4; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
-  .drawer { position: fixed; right: 0; top: 0; height: 100vh; width: min(520px, 95vw); background: var(--panel); border-left: 1px solid var(--border); padding: 22px; overflow-y: auto; transform: translateX(100%); transition: transform 0.2s ease; z-index: 50; box-shadow: -8px 0 30px rgba(0,0,0,0.45); }
+  .drawer { position: fixed; right: 0; top: 0; height: 100vh; width: min(520px, 95vw); background: #ffffff; border-left: 1px solid #cfc8bc; padding: 24px; overflow-y: auto; transform: translateX(100%); transition: transform 0.2s ease; z-index: 50; box-shadow: -6px 0 24px rgba(28,25,23,0.12); }
   .drawer.open { transform: translateX(0); }
-  .quote-box { background: var(--bg); border-left: 3px solid var(--accent-2); padding: 10px 12px; border-radius: 6px; margin: 8px 0; font-size: 12px; }
+  .quote-box { background: #faf8f4; border-left: 3px solid var(--accent-2); padding: 10px 12px; border-radius: 3px; margin: 8px 0; font-size: 12px; }
   .quote-box.unverified { border-left-color: var(--warn); }
-  pre { background: var(--bg); padding: 10px; border-radius: 8px; overflow-x: auto; font-size: 12px; border: 1px solid var(--border); }
+  pre { background: #faf8f4; padding: 10px; border-radius: 3px; overflow-x: auto; font-size: 12px; border: 1px solid var(--border); color: var(--text); }
   .op-item { font-size: 12px; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
   .burst-chip { display: inline-block; margin: 3px 4px 3px 0; padding: 4px 9px; border-radius: 8px; background: var(--panel-2); border: 1px solid var(--border); font-size: 12px; }
 </style>
 </head>
 <body>
 <header>
-  <span class="badge">SignalTree Living Survey</span>
+  <span class="badge">SciLineage Living Survey</span>
   <span class="badge badge-green" id="verBadge">v1 · Epoch 1</span>
   <h1 id="topicTitle">Loading...</h1>
   <p class="subtitle" id="topicDesc"></p>
@@ -276,7 +281,7 @@ function exportFilteredBibtex() {
 }
 
 function openSubmitModal() {
-  const url = prompt("Enter arXiv / Paper URL to generate a SignalTree GitHub PR submission snippet:");
+  const url = prompt("Enter arXiv / Paper URL to generate a SciLineage GitHub PR submission snippet:");
   if (!url) return;
   const snippet = JSON.stringify({ action: "SUBMIT_PAPER", topic: TREE.tree_id, url: url.trim() }, null, 2);
   navigator.clipboard.writeText(snippet).catch(() => {});
