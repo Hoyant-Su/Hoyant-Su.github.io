@@ -58,6 +58,7 @@
 </head>
 <body>
 <header>
+  <div class="brand-bar"><img src="../assets/scilineage_owl.png" alt="SciLineage" /><a href="../index.html" style="font-size:13px;font-weight:600;">&larr; SciLineage Portals</a></div>
   <span class="badge">SciLineage Living Survey</span>
   <span class="badge badge-green" id="verBadge">v1 · Epoch 1</span>
   <h1 id="topicTitle">Loading...</h1>
@@ -223,7 +224,7 @@ function renderTable() {
         </td>
         <td><span class="badge">${node ? node.name : "Unassigned"}</span></td>
         <td>${p.method_family || "-"}</td>
-        <td style="font-size:12px; color:#cbd5f5;">${p.key_mechanism || p.core_problem || "-"}</td>
+        <td style="font-size:12px; color:#374151;">${p.key_mechanism || p.core_problem || "-"}</td>
         <td>
           <span class="badge ${provCls}">${verified}/${totalEv} quotes</span>
           <div style="margin-top:6px; font-size:12px;">
@@ -284,9 +285,7 @@ function openSubmitModal() {
   if (!url) return;
   const snippet = JSON.stringify({ action: "SUBMIT_PAPER", topic: TREE.tree_id, url: url.trim() }, null, 2);
   navigator.clipboard.writeText(snippet).catch(() => {});
-  alert("Copied submission JSON (paste into GitHub Issue/PR):
-
-" + snippet);
+  alert("Copied submission JSON (paste into GitHub Issue/PR):\n\n" + snippet);
 }
 
 function renderBurstsAndOps() {
