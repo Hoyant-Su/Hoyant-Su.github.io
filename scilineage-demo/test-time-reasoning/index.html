@@ -274,9 +274,7 @@ function exportFilteredBibtex() {
   author={${(p.authors||[]).join(" and ")}},
   year={${(p.published_at||"2026").slice(0,4)}},
   url={${p.url}}
-}`).join("
-
-");
+}`).join("\n\n");
   navigator.clipboard.writeText(bib).then(() => alert(`Copied ${papers.length} BibTeX entries!`));
 }
 
