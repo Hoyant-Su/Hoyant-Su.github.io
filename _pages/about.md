@@ -33,7 +33,13 @@ My research focuses on **LLM agents**, **agentic reinforcement learning**, **eff
 
 # 📄 Representative Works
 
-1. **SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies**  
+1. **A Survey of Looped Transformers**  
+   *Preprint (Figshare, DOI: 10.6084/m9.figshare.35397742), Dec 2026*  
+   **Haoyang Su**  
+   *TL;DR:* A 250-page survey reviewing **670 works** (166 GitHub repos, 77 HF links) through Dec 2026 under a unified recurrent-operator formulation—synthesizing theory, architectures (Huginn, Ouro, MoR, Looped-MoE), serving systems, 5 cross-modal domains, and variable-depth safety.  
+   [📄 Paper (DOI)](https://doi.org/10.6084/m9.figshare.35397742) · [🌐 Project Page](https://hoyant-su.github.io/Looped-Transformers/) · [💻 GitHub](https://github.com/Hoyant-Su/Looped-Transformers) · [📚 ResearchGate](https://www.researchgate.net/publication/419522780_A_Survey_of_Looped_Transformers)
+
+2. **SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies**  
    *arXiv preprint arXiv:2612.24627 (2026)*  
    **Haoyang Su**  
    *TL;DR:* Operates above static LLM survey writers—combining macro frontier discovery & white-space prediction (bibliographic coupling, author migration, survey supply gaps, ecosystem signals) with micro living domain genealogies (verbatim-verified epistemic triples, gated local bifurcation, and retroactive lifting).  
