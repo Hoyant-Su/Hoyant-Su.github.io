@@ -37,7 +37,7 @@ My research focuses on **LLM agents**, **agentic reinforcement learning**, **eff
    *Preprint (Figshare, DOI: 10.6084/m9.figshare.35397742), Dec 2026*  
    **Haoyang Su**  
    *TL;DR:* A 250-page survey reviewing **670 works** (166 GitHub repos, 77 HF links) through Dec 2026 under a unified recurrent-operator formulation—synthesizing theory, architectures (Huginn, Ouro, MoR, Looped-MoE), serving systems, 5 cross-modal domains, and variable-depth safety.  
-   [📄 Paper (DOI)](https://doi.org/10.6084/m9.figshare.35397742) · [🌐 Project Page](https://hoyant-su.github.io/Looped-Transformers/) · [💻 GitHub](https://github.com/Hoyant-Su/Looped-Transformers) · [📚 ResearchGate](https://www.researchgate.net/publication/419522780_A_Survey_of_Looped_Transformers)
+   [📄 Paper (DOI)](https://doi.org/10.6084/m9.figshare.35397742) · [🌐 Project Page](https://hoyant-su.github.io/Looped-Transformers/) · [💻 GitHub](https://github.com/Hoyant-Su/Looped-Transformers) · [📝 HF Blog](https://huggingface.co/blog/Hoyant-Su/why-looped-transformer-papers-seem-to-contradict-e) · [🤗 Checkpoints Collection](https://huggingface.co/collections/Hoyant-Su/looped-transformers-flagship-open-checkpoints-6b252fefc3201fe5275e9f6a) · [📚 ResearchGate](https://www.researchgate.net/publication/419522780_A_Survey_of_Looped_Transformers)
 
 2. **SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies**  
    *arXiv preprint arXiv:2612.24627 (2026)*  
