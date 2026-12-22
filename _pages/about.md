@@ -27,7 +27,7 @@ redirect_from:
 
 My research focuses on **LLM agents**, **agentic reinforcement learning**, **efficient inference for coding & CLI agents**, and **autonomous scientific synthesis**—spanning multi-turn credit assignment (**A³ / ShellOps**), adaptive structured agentic inference (**JevSpawn**), native non-Transformer speculative decoding (**Spancast**), and living domain genealogies (**SciLineage**). Previously, I also worked on multimodal medical AI and vision–language agent systems.
 
-**Quick Links:** [GitHub](https://github.com/Hoyant-Su) · [Hugging Face](https://huggingface.co/Hoyant-Su) · [X (@HaoyangSu_)](https://x.com/HaoyangSu_) · [Google Scholar](https://scholar.google.com/citations?user=a5INLkEAAAAJ) · [ORCID](https://orcid.org/0000-0003-3378-1440)
+**Quick Links:** [GitHub](https://github.com/Hoyant-Su) · [Hugging Face](https://huggingface.co/Hoyant-Su) · [PyPI (`spancast-serving`)](https://pypi.org/project/spancast-serving/) · [X (@HaoyangSu_)](https://x.com/HaoyangSu_) · [Google Scholar](https://scholar.google.com/citations?user=a5INLkEAAAAJ) · [ORCID](https://orcid.org/0000-0003-3378-1440) · [MedLib Open Benchmark](https://hoyant-su.github.io/medlib-benchmark/)
 
 ---
 
@@ -36,7 +36,7 @@ My research focuses on **LLM agents**, **agentic reinforcement learning**, **eff
 1. **A Survey of Looped Transformers**  
    *Preprint (Figshare, DOI: 10.6084/m9.figshare.35397742), Dec 2026*  
    **Haoyang Su**  
-   *TL;DR:* A 250-page survey reviewing **670 works** (166 GitHub repos, 77 HF links) through Dec 2026 under a unified recurrent-operator formulation—synthesizing theory, architectures (Huginn, Ouro, MoR, Looped-MoE), serving systems, 5 cross-modal domains, and variable-depth safety.  
+   *TL;DR:* A 250-page survey reviewing **671 works** (168 GitHub repos, 77 HF links) through Dec 2026 under a unified recurrent-operator formulation—synthesizing theory, architectures (Huginn, Ouro, MoR, Looped-MoE), serving systems, 5 cross-modal domains, and variable-depth safety.  
    [📄 Paper (DOI)](https://doi.org/10.6084/m9.figshare.35397742) · [🌐 Project Page](https://hoyant-su.github.io/Looped-Transformers/) · [💻 GitHub](https://github.com/Hoyant-Su/Looped-Transformers) · [📝 HF Blog](https://huggingface.co/blog/Hoyant-Su/why-looped-transformer-papers-seem-to-contradict-e) · [🤗 Checkpoints Collection](https://huggingface.co/collections/Hoyant-Su/looped-transformers-flagship-open-checkpoints-6b252fefc3201fe5275e9f6a) · [📚 ResearchGate](https://www.researchgate.net/publication/419522780_A_Survey_of_Looped_Transformers)
 
 2. **SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies**  
@@ -45,13 +45,13 @@ My research focuses on **LLM agents**, **agentic reinforcement learning**, **eff
    *TL;DR:* Operates above static LLM survey writers—combining macro frontier discovery & white-space prediction (bibliographic coupling, author migration, survey supply gaps, ecosystem signals) with micro living domain genealogies (verbatim-verified epistemic triples, gated local bifurcation, and retroactive lifting).  
    [📄 Paper](https://arxiv.org/abs/2612.24627) · [🌐 Project Page & Explorer](https://hoyant-su.github.io/scilineage-demo/?v=4) · [💻 Code](https://github.com/Hoyant-Su/SciLineage)
 
-2. **Spancast: Native Draft Architectures for Speculative Decoding in the Coding Era**  
+3. **Spancast: Native Draft Architectures for Speculative Decoding in the Coding Era**  
    *arXiv preprint arXiv:2612.05048 (2026)*  
    **Haoyang Su**, Weiran Huang  
-   *TL;DR:* A 98.6M non-Transformer drafter (Grouped State Channel + Null-Key Attention + Masked Parallel Tree Decoding) achieving **3.1×–5.0× wall-clock speedup** zero-shot across **17 target LLMs (3B–32B)** with no target-specific fine-tuning.  
-   [📄 Paper](https://arxiv.org/abs/2612.05048) · [🌐 Project Page](https://hoyant-su.github.io/Spancast/) · [💻 Code](https://github.com/Hoyant-Su/Spancast) · [🤗 Model](https://huggingface.co/Hoyant-Su/Spancast) · [📝 Blog](https://huggingface.co/blog/Hoyant-Su/why-your-speculative-drafter-shouldnt-be-a-transfo)
+   *TL;DR:* A 98.6M non-Transformer drafter (Grouped State Channel + Null-Key Attention + Masked Parallel Tree Decoding) achieving **2.9×–5.0× wall-clock speedup** zero-shot across **17 target LLMs from 15 model families (3B–32B)** with zero-patch `vLLM` & `SGLang 1.0+` plugins (`pip install spancast-serving`).  
+   [📄 Paper](https://arxiv.org/abs/2612.05048) · [🌐 Project Page](https://hoyant-su.github.io/Spancast/) · [💻 Code](https://github.com/Hoyant-Su/Spancast) · [📦 PyPI (`spancast-serving`)](https://pypi.org/project/spancast-serving/) · [🤗 Model](https://huggingface.co/Hoyant-Su/Spancast) · [📝 Blog](https://huggingface.co/blog/Hoyant-Su/why-your-speculative-drafter-shouldnt-be-a-transfo)
 
-3. **JevSpawn: Adaptive Agentic Inference through Compositional Action Spaces**  
+4. **JevSpawn: Adaptive Agentic Inference through Compositional Action Spaces**  
    *arXiv preprint arXiv:2610.00437 (2026)*  
    **Haoyang Su**, Weiran Huang  
    *TL;DR:* Training-free compositional policy connecting natural-language task specs to adaptive finite action spaces with parallel spawning, shared prefix reuse, and feedback-driven branch recovery.  
