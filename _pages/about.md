@@ -74,7 +74,7 @@ My research focuses on **LLM agents**, **agentic reinforcement learning**, **eff
    [📄 Paper Link](https://arxiv.org/abs/2604.21937)
 
 7. **LAMMI-Pathology: A Tool-Centric Bottom-Up LVLM-Agent Framework for Molecularly Informed Medical Intelligence in Pathology**  
-   *AAAI 2027*  
+   *AAAI 2027 (Oral)*  
    **Haoyang Su**, Shaoting Zhang, Xiaosong Wang  
    [📄 Paper Link](https://arxiv.org/abs/2602.18773)
 
